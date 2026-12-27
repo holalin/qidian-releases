@@ -1,0 +1,43 @@
+name: Sync Releases to Qidian Studio Website
+
+on:
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '指定要同步的 Release Tag（留空则自动同步所有产品的最新正式版）'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-releases-to-site
+  cancel-in-progress: false
+
+jobs:
+  sync-supabase:
+    # Skip drafts and prereleases on automatic release events
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.release.draft == false && github.event.release.prerelease == false)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync latest release links to Supabase
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TAG: ${{ inputs.tag }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          QIDIAN_DL_BASE: https://qidian-dl.zhelin513.workers.dev
+        run: node .github/scripts/sync-releases.mjs
