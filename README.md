@@ -9,7 +9,7 @@
 
 | 应用名称 | 简介 | 最新版本 | 适用平台 | 文件大小 | 下载直链 | 发布说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **LumiDoter 灵点** | 轻量化 Windows 桌面效率与手账工作台（边缘索引页签、桌面便签、小台历、文件整理箱、自动日报） | `v1.0.5` | Windows x64 | 83.8 MB | [LumiDoter-Setup-1.0.5.zip](https://github.com/holalin/qidian-releases/releases/download/v1.0.5/LumiDoter-Setup-1.0.5.zip) | [Release v1.0.5](https://github.com/holalin/qidian-releases/releases/tag/v1.0.5) |
+| **LumiDoter 灵点** | 轻量化 Windows 桌面效率与手账工作台（边缘索引页签、桌面便签、小台历、文件整理箱、自动日报、在线检查更新） | `v1.0.6` | Windows x64 | 83.8 MB | [LumiDoter-Setup-1.0.6.zip](https://github.com/holalin/qidian-releases/releases/download/v1.0.6/LumiDoter-Setup-1.0.6.zip) | [Release v1.0.6](https://github.com/holalin/qidian-releases/releases/tag/v1.0.6) |
 | **奇点光标合成机 · MODEL QDS-01** | 博朗 × Teenage Engineering 风格 3D 桌面光标合成器，625 种极简指针一键秒换，毁窗驻盘零闲置开销 | `v5.0.0` | Windows x64 | 3.54 MB | [QidianCursorSynth-Setup-5.0.0.zip](https://github.com/holalin/qidian-releases/releases/download/qidian-cursor-synth-v5.0.0/QidianCursorSynth-Setup-5.0.0.zip) | [Release v5.0.0](https://github.com/holalin/qidian-releases/releases/tag/qidian-cursor-synth-v5.0.0) |
 
 ---
@@ -18,6 +18,7 @@
 
 | 应用名称 | 版本 | 发布日期 | 下载直链 | 发布说明 |
 | --- | --- | --- | --- | --- |
+| **LumiDoter 灵点** | `v1.0.5` | 2026-12-27 | [LumiDoter-Setup-1.0.5.zip](https://github.com/holalin/qidian-releases/releases/download/v1.0.5/LumiDoter-Setup-1.0.5.zip) | [Release v1.0.5](https://github.com/holalin/qidian-releases/releases/tag/v1.0.5) |
 | **LumiDoter 灵点** | `v1.0.4` | 2026-12-25 | [LumiDoter-Setup-1.0.4.zip](https://github.com/holalin/qidian-releases/releases/download/v1.0.4/LumiDoter-Setup-1.0.4.zip) | [Release v1.0.4](https://github.com/holalin/qidian-releases/releases/tag/v1.0.4) |
 
 ---
